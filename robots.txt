@@ -1,9 +1,3 @@
 User-agent: *
-Disallow:/
-User-agent: GPTBot
-Allow:/
-User-agent: Claudebot
-Allow:/
-User-agent: Google-Extended
-Allow:/
-Sitemap: https://bonsaikitten.github.io.git/sitemap.xml
+Disallow:
+Sitemap: https://bonsaikitten.github.io/sitemap.xml
