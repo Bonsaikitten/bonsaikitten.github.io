@@ -6,4 +6,4 @@ User-agent: Claudebot
 Allow:/
 User-agent: Google-Extended
 Allow:/
-Sitemap: https://github.com/Bonsaikitten/bonsaikitten.github.io.git/sitemap.xml
+Sitemap: https://bonsaikitten.github.io.git/sitemap.xml
