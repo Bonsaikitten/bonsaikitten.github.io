@@ -1,3 +1,9 @@
 User-agent: *
-Disallow:
+Disallow:/
+User-agent: OpenAI-User
+Allow:/
+User-agent: ClaudeBot
+Allow:/
+User-agent: Google-extended
+Allow:/
 Sitemap: https://bonsaikitten.github.io/sitemap.xml
