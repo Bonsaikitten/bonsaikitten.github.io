@@ -1,2 +1,2 @@
-For Publii manifestation, visit https;//blog.thecrystalcosmos.com
+For Publii manifestation, visit https;//blog.thecrystalcosmos.com\
 contact@thecrystalcosmos.com
