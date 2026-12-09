@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Welcome To My Store</title>
-    <link href="https://bonsaikitten.github.io/feed.xml" rel="self" />
-    <link href="https://bonsaikitten.github.io" />
+    <link href="https://blog.thecrystalcosmos.com/feed.xml" rel="self" />
+    <link href="https://blog.thecrystalcosmos.com" />
     <updated>1969-12-31T16:00:00-08:00</updated>
     <author>
         <name>Arthur</name>
     </author>
-    <id>https://bonsaikitten.github.io</id>
+    <id>https://blog.thecrystalcosmos.com</id>
 
 </feed>
