@@ -1,5 +1,7 @@
 User-agent: *
 Disallow:/
+User-agent: Leo
+Allow:/
 User-agent: OpenAI-User
 Allow:/
 User-agent: ClaudeBot
