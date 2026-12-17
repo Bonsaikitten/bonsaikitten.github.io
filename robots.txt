@@ -1,6 +1,8 @@
 User-agent: *
 Disallow:/
-User-agent: Leo
+User-agent: Bravebot
+Allow:/
+User-agent: Googlebot
 Allow:/
 User-agent: OpenAI-User
 Allow:/
